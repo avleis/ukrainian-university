@@ -19,9 +19,26 @@ public class FunctionTable
 
     static readonly ConsoleMenu FunctionListMenu = new("─── Вибір функції ───", FunctionNames, "назад");
 
+    public void RunMenu()
+    {
+        while (true)
+        {
+            int choice = FunctionTableMenu.Choose();
+            
+            switch (choice)
+            {
+                case 1: ChooseFunction(); break;
+                case 2: SetRange(); break;
+                case 3: ShowTable(); break;
+                case 0: return;
+            }
+
+            ConsoleInput.WaitForEnter();
+        }
+    }
+    
     void ChooseFunction()
     {
-        
         int choice = FunctionListMenu.Choose("Оберіть функцію: ");
         
         if (choice != 0)
@@ -120,24 +137,6 @@ public class FunctionTable
             {
                 Console.WriteLine($"{x,xWidth:F2} │{"-",yWidth}");
             }
-        }
-    }
-
-    public void RunMenu()
-    {
-        while (true)
-        {
-            int choice = FunctionTableMenu.Choose();
-            
-            switch (choice)
-            {
-                case 1: ChooseFunction(); break;
-                case 2: SetRange(); break;
-                case 3: ShowTable(); break;
-                case 0: return;
-            }
-
-            ConsoleInput.WaitForEnter();
         }
     }
 }

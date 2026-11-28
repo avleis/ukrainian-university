@@ -18,8 +18,24 @@ public class GradeConverter
         ("60–63",  'E', "задовільно"),
         ("0–59",   'F', "незадовільно")
     ];
+    
+    public void RunMenu()
+    {
+        while (true)
+        {
+            int choice = GradeConverterMenu.Choose();
+            
+            switch (choice)
+            {
+                case 1: Convert(); break;
+                case 2: ShowScale(); break;
+                case 0: return;
+            }
 
-    // інтервали перевіряються один раз; результат — номер рядка в масиві Grades
+            ConsoleInput.WaitForEnter();
+        }
+    }
+
     int GetGradeIndex(int score)
     {
         if (score > 89) return 0;
@@ -50,23 +66,6 @@ public class GradeConverter
         foreach (var (points, ects, national) in Grades)
         {
             Console.WriteLine(FormatRow(points, ects, national));
-        }
-    }
-
-    public void RunMenu()
-    {
-        while (true)
-        {
-            int choice = GradeConverterMenu.Choose();
-            
-            switch (choice)
-            {
-                case 1: Convert(); break;
-                case 2: ShowScale(); break;
-                case 0: return;
-            }
-
-            ConsoleInput.WaitForEnter();
         }
     }
 }

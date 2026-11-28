@@ -17,6 +17,25 @@ public class PhoneBook
         "додати контакт",
         "видалити контакт"
     ], "назад");
+    
+    public void RunMenu()
+    {
+        while (true)
+        {
+            int choice = PhoneBookMenu.Choose();
+
+            switch (choice)
+            {
+                case 1: ShowAll(); break;
+                case 2: Find(); break;
+                case 3: Add(); break;
+                case 4: Remove(); break;
+                case 0: return;
+            }
+
+            ConsoleInput.WaitForEnter();
+        }
+    }
 
     void ShowAll()
     {
@@ -113,24 +132,5 @@ public class PhoneBook
         }
 
         return true;
-    }
-
-    public void RunMenu()
-    {
-        while (true)
-        {
-            int choice = PhoneBookMenu.Choose();
-
-            switch (choice)
-            {
-                case 1: ShowAll(); break;
-                case 2: Find(); break;
-                case 3: Add(); break;
-                case 4: Remove(); break;
-                case 0: return;
-            }
-
-            ConsoleInput.WaitForEnter();
-        }
     }
 }
