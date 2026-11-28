@@ -7,7 +7,7 @@ public partial class DatePicker : Form
     public DatePicker()
     {
         InitializeComponent();
-        label.Text = "Сьогодні: " + dateTimePicker.Value.ToString(dateTimePicker.CustomFormat, CultureInfo.InvariantCulture);
+        label.Text = string.Format("Сьогодні: {0}", dateTimePicker.Text);
     }
 
     private void button_Click(object sender, EventArgs e)
@@ -18,6 +18,6 @@ public partial class DatePicker : Form
 
     private void dateTimePicker_ValueChanged(object sender, EventArgs e)
     {
-        label.Text = string.Format("Обрана дата: " + dateTimePicker.Text);
+        label.Text = string.Format("Обрана дата: {0}", dateTimePicker.Text);
     }
 }

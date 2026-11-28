@@ -43,7 +43,6 @@ partial class Greetings
         button.Text = "Натисни мене";
         button.UseVisualStyleBackColor = true;
         button.Click += button_Click;
-        button.MouseHover += mouse_Hover;
         // 
         // label
         // 
@@ -54,6 +53,7 @@ partial class Greetings
         label.TabIndex = 2;
         label.Text = "Microsoft Visual C# 11";
         label.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+        button.MouseHover += mouse_Hover;
         // 
         // Greetings
         // 

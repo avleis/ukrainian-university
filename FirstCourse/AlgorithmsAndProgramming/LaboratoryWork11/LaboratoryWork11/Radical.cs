@@ -13,9 +13,12 @@ public partial class Radical : Form
     {
         if (!double.TryParse(textBox.Text, out double x))
         {
-            label.ForeColor = Color.Red;
-            label.Text = "Слід вводити числа";
-            return;
+            if (x < 0)
+            {
+                label.ForeColor = Color.Red;
+                label.Text = "Слід вводити числа";
+                return;
+            }
         }
 
         var y = Math.Sqrt(x);

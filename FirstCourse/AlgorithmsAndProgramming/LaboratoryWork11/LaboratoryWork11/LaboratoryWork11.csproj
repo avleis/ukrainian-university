@@ -8,4 +8,13 @@
         <ImplicitUsings>enable</ImplicitUsings>
     </PropertyGroup>
 
+    <ItemGroup>
+      <Compile Update="Radical.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Password.cs">
+        <SubType>Form</SubType>
+      </Compile>
+    </ItemGroup>
+
 </Project>

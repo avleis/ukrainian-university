@@ -62,11 +62,6 @@ partial class Password
         textBox.Location = new System.Drawing.Point(50, 12);
         textBox.Name = "textBox";
         textBox.Size = new System.Drawing.Size(100, 23);
-        
-        textBox.Text = null; 
-        textBox.TabIndex = 0;
-        textBox.PasswordChar = '*';
-        textBox.Font = new Font("Courier New", 10.0F);
         // 
         // Password
         // 
