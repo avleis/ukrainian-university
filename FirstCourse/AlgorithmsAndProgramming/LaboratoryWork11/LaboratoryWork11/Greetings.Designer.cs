@@ -1,6 +1,6 @@
 ﻿namespace LaboratoryWork11;
 
-partial class MyFirstForm
+partial class Greetings
 {
     /// <summary>
     ///  Required designer variable.
@@ -30,27 +30,43 @@ partial class MyFirstForm
     private void InitializeComponent()
     {
         button = new System.Windows.Forms.Button();
+        label = new System.Windows.Forms.Label();
         SuspendLayout();
         // 
         // button
         // 
-        button.Location = new System.Drawing.Point(331, 178);
+        button.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right));
+        button.Location = new System.Drawing.Point(50, 60);
         button.Name = "button";
-        button.Size = new System.Drawing.Size(104, 23);
+        button.Size = new System.Drawing.Size(100, 25);
         button.TabIndex = 1;
         button.Text = "Натисни мене";
         button.UseVisualStyleBackColor = true;
         button.Click += button_Click;
+        button.MouseHover += mouse_Hover;
         // 
-        // MyFirstForm
+        // label
+        // 
+        label.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right));
+        label.Location = new System.Drawing.Point(35, 25);
+        label.Name = "label";
+        label.Size = new System.Drawing.Size(130, 20);
+        label.TabIndex = 2;
+        label.Text = "Microsoft Visual C# 11";
+        label.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+        // 
+        // Greetings
         // 
         AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
         AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-        ClientSize = new System.Drawing.Size(800, 450);
+        ClientSize = new System.Drawing.Size(200, 150);
+        Controls.Add(label);
         Controls.Add(button);
-        Text = "Label";
+        Text = "Привітання";
         ResumeLayout(false);
     }
+
+    private System.Windows.Forms.Label label;
 
     private System.Windows.Forms.Button button;
 
