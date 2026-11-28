@@ -1,0 +1,40 @@
+# У репозиторії текстові файли зберігаються з LF.
+# Під час checkout Git ставить рідні для системи кінці рядків:
+# CRLF на Windows, LF на macOS. Це правило важливіше за core.autocrlf.
+* text=auto
+
+# Код і файли проєктів C#
+*.cs          text diff=csharp
+*.csproj      text
+*.sln         text
+*.slnx        text
+*.props       text
+*.targets     text
+*.config      text
+*.json        text
+*.xml         text
+*.DotSettings text
+
+# Windows Forms
+*.resx        text
+*.settings    text
+
+# Документація і дані
+*.md          text diff=markdown
+*.txt         text
+
+# Скрипти, яким потрібні певні кінці рядків незалежно від системи
+*.sh          text eol=lf
+*.bat         text eol=crlf
+*.cmd         text eol=crlf
+*.ps1         text eol=crlf
+
+# Бінарні файли: без перетворення кінців рядків і без текстового diff
+*.docx binary
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.bmp  binary
+*.ico  binary
