@@ -11,13 +11,13 @@ public class FunctionTable
     double limit = 5;
     double step = 0.5;
 
-    static readonly ConsoleMenu FunctionTableMenu = new("─── Таблиця функцій ───", [
+    readonly ConsoleMenu FunctionTableMenu = new("─── Таблиця функцій ───", [
         "обрати функцію",
         "задати діапазон",
         "показати таблицю"
     ], "назад");
 
-    static readonly ConsoleMenu FunctionListMenu = new("─── Вибір функції ───", FunctionNames, "назад");
+    readonly ConsoleMenu FunctionListMenu = new("─── Вибір функції ───", FunctionNames, "назад");
 
     public void RunMenu()
     {
